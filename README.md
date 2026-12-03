@@ -54,6 +54,26 @@ codex plugin add sendbird-cli@sendbird
 
 In Codex, call a skill with `$`, for example `$sendbird-client:setup`. Codex runs a plugin's hooks only after you trust them; the client plugin's README explains what its hooks do.
 
+### If you added a `sendbird` marketplace before
+
+Until October 2026 the client plugin's own repository, `sendbird/sendbird-client-plugin`, was also a marketplace named `sendbird`, and it listed only `sendbird-client`. If you added that one, the `sendbird` name still points to it, so the CLI plugin is not found. In Codex, adding this repository stops with `marketplace 'sendbird' is already added from a different source`, and `codex plugin add sendbird-cli@sendbird` fails with ``plugin `sendbird-cli` was not found in marketplace `sendbird` ``. Remove the old one, add this one, and install again:
+
+```bash
+# Claude Code
+claude plugin marketplace remove sendbird
+claude plugin marketplace add sendbird/sendbird-plugins
+claude plugin install sendbird-client@sendbird
+claude plugin install sendbird-cli@sendbird
+
+# Codex
+codex plugin marketplace remove sendbird
+codex plugin marketplace add sendbird/sendbird-plugins
+codex plugin add sendbird-client@sendbird
+codex plugin add sendbird-cli@sendbird
+```
+
+Install only the plugins you use. Installing `sendbird-client` again moves it to the release this list pins.
+
 ### For a whole team
 
 To have everyone who opens a repository see the `sendbird` marketplace, commit this to `.claude/settings.json` in that repository. It registers the marketplace and turns on auto-update; each teammate still installs the plugin once with `claude plugin install sendbird-client@sendbird --scope project`.
