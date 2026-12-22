@@ -10,8 +10,8 @@
         "source": "git-subdir",
         "url": "https://github.com/sendbird/sendbird-client-plugin.git",
         "path": "plugins/sendbird-client",
-        "ref": "v1.0.8",
-        "sha": "7b1536606aedd414f55fb52351e017ac686f936f"
+        "ref": "v1.0.10",
+        "sha": "f794125ba1929ad89635f64aa20b00496caa46c9"
       },
       "policy": {
         "installation": "AVAILABLE",
