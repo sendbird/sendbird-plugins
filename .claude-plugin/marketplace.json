@@ -12,8 +12,8 @@
         "source": "git-subdir",
         "url": "https://github.com/sendbird/sendbird-client-plugin.git",
         "path": "plugins/sendbird-client",
-        "ref": "v1.0.12",
-        "sha": "2e390f8f384d0efc94dde3edd5bf985330df8fd7"
+        "ref": "v1.0.13",
+        "sha": "519752cfbc6e0be9baa45aa8ac7c87a648c3545a"
       },
       "description": "Add Sendbird Chat (including authentication and sessions), UIKit, and Calls to iOS, Android, React, and React Native apps from Claude Code or Codex, writing code from verified documentation and the Sendbird SDK you have installed. It runs local shell scripts as hooks. See \"What runs on your machine\" in the README.",
       "displayName": "Sendbird Client Plugin",
